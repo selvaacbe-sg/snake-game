@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#2b0f60"/>
+      <stop offset=".6" stop-color="#12062e"/>
+      <stop offset="1" stop-color="#07021a"/>
+    </radialGradient>
+    <linearGradient id="body" gradientUnits="userSpaceOnUse" x1="330" y1="382" x2="160" y2="150">
+      <stop offset="0" stop-color="#22f0ff"/>
+      <stop offset=".55" stop-color="#9b6cff"/>
+      <stop offset="1" stop-color="#ff2bd6"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="40%" cy="38%" r="65%">
+      <stop offset="0" stop-color="#fffbe0"/>
+      <stop offset=".45" stop-color="#ffe14d"/>
+      <stop offset="1" stop-color="#ff7a1f"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#9b6cff" stroke-opacity=".14" stroke-width="2"/>
+    </pattern>
+    <clipPath id="shape"><rect width="512" height="512" rx="112"/></clipPath>
+  </defs>
+  <g clip-path="url(#shape)">
+    <rect width="512" height="512" fill="url(#bg)"/>
+    <rect width="512" height="512" fill="url(#grid)"/>
+    <g transform="">
+      <g transform="translate(542 0) scale(-1 1) translate(-22 -10)">
+        <!-- glow underlay -->
+        <path d="M160 150H302a58 58 0 0 1 0 116H210a58 58 0 0 0 0 116H330" fill="none" stroke="#ff2bd6" stroke-opacity=".55" stroke-width="84" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+        <circle cx="410" cy="382" r="30" fill="#ffb02e" opacity=".8" filter="url(#soft)"/>
+        <!-- body -->
+        <path d="M160 150H302a58 58 0 0 1 0 116H210a58 58 0 0 0 0 116H330" fill="none" stroke="url(#body)" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- head -->
+        <circle cx="336" cy="382" r="40" fill="#22f0ff" opacity=".6" filter="url(#soft)"/>
+        <circle cx="336" cy="382" r="38" fill="#22f0ff"/>
+        <circle cx="346" cy="366" r="9.5" fill="#fff"/><circle cx="349.5" cy="366" r="4.8" fill="#0a0418"/>
+        <circle cx="346" cy="398" r="9.5" fill="#fff"/><circle cx="349.5" cy="398" r="4.8" fill="#0a0418"/>
+        <!-- food -->
+        <circle cx="414" cy="382" r="21" fill="url(#orb)"/>
+      </g>
+    </g>
+  </g>
+</svg>
